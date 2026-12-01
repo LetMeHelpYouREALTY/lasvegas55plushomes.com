@@ -4,7 +4,6 @@ import { canonicalOrigin } from "@/lib/canonical-host";
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const baseUrl = canonicalOrigin((await headers()).get("host"));
-  const lastModified = new Date();
 
   // Core pages
   const corePages = [
@@ -272,7 +271,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return allPages.map((page) => ({
     url: page.url,
-    lastModified,
     changeFrequency: page.changeFrequency,
     priority: page.priority,
   }));
