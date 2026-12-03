@@ -87,9 +87,8 @@ export function generateRealEstateAgentSchema() {
     "@id": `${BASE_URL}#organization`,
     name: "Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy",
     alternateName: [
-      "HeyBerkshire",
-      "BHHS Nevada Properties",
-      "Berkshire Hathaway HomeServices",
+      "Sun City Summerlin 55+ Real Estate",
+      "Homes by Dr. Jan Duffy",
     ],
     url: BASE_URL,
     logo: `${BASE_URL}/images/dr-jan-duffy.jpg`,
@@ -158,16 +157,7 @@ export function generateRealEstateAgentSchema() {
     },
     sameAs: Object.values(socialProfiles),
     parentOrganization: {
-      "@type": "Organization",
-      "@id": `${BASE_URL}#parent-organization`,
-      name: "Berkshire Hathaway HomeServices Nevada Properties",
-      url: "https://www.bfrre.com",
-      parentOrganization: {
-        "@type": "Organization",
-        name: "Berkshire Hathaway HomeServices",
-        url: "https://www.bhhs.com",
-        sameAs: "https://en.wikipedia.org/wiki/Berkshire_Hathaway_HomeServices",
-      },
+      "@id": "https://www.drjanduffy.com/#organization",
     },
     knowsAbout: [
       "Las Vegas real estate",

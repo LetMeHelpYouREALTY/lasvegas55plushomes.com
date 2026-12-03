@@ -189,7 +189,7 @@ export default function Footer() {
               <li className="flex items-start">
                 <MapPin className="h-5 w-5 mr-3 text-gold flex-shrink-0 mt-0.5" />
                 <span className="text-slate-300 text-sm">
-                  9406 Del Webb Blvd
+                  9406 Del Webb Boulevard
                   <br />
                   Las Vegas, NV 89134
                 </span>
@@ -206,10 +206,10 @@ export default function Footer() {
               <li className="flex items-center">
                 <Mail className="h-5 w-5 mr-3 text-gold flex-shrink-0" />
                 <Link
-                  href="mailto:homes@heyberkshire.com"
+                  href="mailto:drduffy@bhhsnv.com"
                   className="text-slate-300 hover:text-white transition-colors text-sm"
                 >
-                  Homes@HeyBerkshire.com
+                  drduffy@bhhsnv.com
                 </Link>
               </li>
             </ul>

@@ -43,7 +43,7 @@ const personSchema = {
   description:
     "Licensed real estate agent with Berkshire Hathaway HomeServices Nevada Properties, serving Las Vegas, Henderson, and Summerlin since 2008.",
   telephone: "+17025001955",
-  email: "homes@heyberkshire.com",
+  email: "drduffy@bhhsnv.com",
   url: "https://www.lasvegas55plushomes.com/about",
   image: "https://www.lasvegas55plushomes.com/images/dr-jan-duffy.jpg",
   worksFor: {
@@ -201,11 +201,11 @@ export default function AboutPage() {
                       <span className="font-semibold">(702) 500-1955</span>
                     </a>
                     <a
-                      href="mailto:homes@heyberkshire.com"
+                      href="mailto:drduffy@bhhsnv.com"
                       className="flex items-center text-slate-700 hover:text-blue-600"
                     >
                       <Mail className="h-5 w-5 mr-3 text-blue-600" />
-                      Homes@HeyBerkshire.com
+                      drduffy@bhhsnv.com
                     </a>
                     <div className="flex items-start text-slate-700">
                       <MapPin className="h-5 w-5 mr-3 text-blue-600 mt-0.5" />

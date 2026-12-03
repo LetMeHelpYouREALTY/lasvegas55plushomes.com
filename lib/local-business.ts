@@ -28,14 +28,14 @@ export const localBusiness = {
     sms: "sms:+17025001955",
     e164: "+17025001955",
   },
-  email: "homes@heyberkshire.com",
+  email: "drduffy@bhhsnv.com",
   address: {
-    streetAddress: "9406 Del Webb Blvd",
+    streetAddress: "9406 Del Webb Boulevard",
     addressLocality: "Las Vegas",
     addressRegion: "NV",
     postalCode: "89134",
     addressCountry: "US",
-    full: "9406 Del Webb Blvd, Las Vegas, NV 89134",
+    full: "9406 Del Webb Boulevard, Las Vegas, NV 89134",
   },
   geo: {
     latitude: 36.2048,
