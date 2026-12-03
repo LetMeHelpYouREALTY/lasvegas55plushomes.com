@@ -2,7 +2,7 @@
 // Berkshire Hathaway HomeServices Nevada Properties
 
 export const siteConfig = {
-  name: "HeyBerkshire",
+  name: "Sun City Summerlin 55+ Real Estate",
   fullName: "Berkshire Hathaway HomeServices Nevada Properties",
   tagline: "Private Client Real Estate Advisory",
   /** Full brand line for titles and OG: Berkshire Hathaway HomeServices Nevada Properties | Private Client Real Estate Advisory */
@@ -22,18 +22,18 @@ export const agentInfo = {
   phone: "(702) 500-1955",
   phoneFormatted: "(702) 500-1955",
   phoneTel: "tel:+17025001955",
-  email: "homes@heyberkshire.com",
+  email: "drduffy@bhhsnv.com",
   brokerage: "Berkshire Hathaway HomeServices Nevada Properties",
 };
 
 export const officeInfo = {
   name: "Berkshire Hathaway HomeServices Nevada Properties",
   address: {
-    street: "9406 Del Webb Blvd",
+    street: "9406 Del Webb Boulevard",
     city: "Las Vegas",
     state: "NV",
     zip: "89134",
-    full: "9406 Del Webb Blvd, Las Vegas, NV 89134",
+    full: "9406 Del Webb Boulevard, Las Vegas, NV 89134",
   },
   coordinates: {
     lat: 36.1893,

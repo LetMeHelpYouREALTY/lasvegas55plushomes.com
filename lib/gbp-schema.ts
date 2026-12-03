@@ -15,7 +15,7 @@ export const businessInfo = {
     display: "(702) 500-1955",
     tel: "+17025001955",
   },
-  email: "homes@heyberkshire.com",
+  email: "drduffy@bhhsnv.com",
   url: "https://www.lasvegas55plushomes.com",
 
   // Business Details
@@ -230,7 +230,7 @@ export const gbpFAQs = [
   {
     question: "How do I schedule a consultation with Dr. Jan Duffy?",
     answer:
-      "Call or text (702) 500-1955 for immediate assistance, or email homes@heyberkshire.com. Office visits available at 9406 Del Webb Blvd, Las Vegas, NV 89134. Open daily 8:00 AM–8:00 PM.",
+      "Call or text (702) 500-1955 for immediate assistance, or email drduffy@bhhsnv.com. Office visits available at 9406 Del Webb Boulevard, Las Vegas, NV 89134. Open daily 8:00 AM–8:00 PM.",
   },
   {
     question: "Does Dr. Jan help with investment properties in Las Vegas?",

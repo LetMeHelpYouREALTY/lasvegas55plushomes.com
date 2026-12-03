@@ -40,7 +40,7 @@ const contactSchema = {
     name: "Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy",
     image: "https://www.lasvegas55plushomes.com/images/dr-jan-duffy.jpg",
     telephone: "+17025001955",
-    email: "homes@heyberkshire.com",
+    email: "drduffy@bhhsnv.com",
     address: {
       "@type": "PostalAddress",
       streetAddress: "9406 Del Webb Blvd",
@@ -115,10 +115,10 @@ export default function ContactPage() {
                   <div>
                     <h3 className="font-semibold text-slate-900 mb-1">Email</h3>
                     <a
-                      href="mailto:homes@heyberkshire.com"
+                      href="mailto:drduffy@bhhsnv.com"
                       className="text-blue-600 hover:text-blue-700 font-medium"
                     >
-                      Homes@HeyBerkshire.com
+                      drduffy@bhhsnv.com
                     </a>
                     <p className="text-sm text-slate-500 mt-1">
                       Typically respond within 2 hours
@@ -290,13 +290,13 @@ export default function ContactPage() {
                 </div>
               </a>
               <a
-                href="mailto:homes@heyberkshire.com"
+                href="mailto:drduffy@bhhsnv.com"
                 className="flex items-center justify-center bg-slate-700 hover:bg-slate-800 text-white p-6 rounded-xl transition-colors"
               >
                 <Mail className="h-8 w-8 mr-4" />
                 <div className="text-left">
                   <div className="font-bold text-lg">Send Email</div>
-                  <div className="text-slate-300">Homes@HeyBerkshire.com</div>
+                  <div className="text-slate-300">drduffy@bhhsnv.com</div>
                 </div>
               </a>
             </div>
