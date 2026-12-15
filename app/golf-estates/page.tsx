@@ -33,14 +33,14 @@ const courses = [
   {
     name: "DragonRidge Country Club",
     community: "MacDonald Highlands",
-    href: "/neighborhoods/macdonald-highlands",
+    href: "/neighborhoods/henderson",
     image: luxuryImages.neighborhoods.macdonaldHighlands,
     note: "Henderson hillside lots with Strip and Black Mountain views. Cross-shop with The Ridges on lifestyle, not just price.",
   },
   {
     name: "Reflection Bay & SouthShore",
     community: "Lake Las Vegas",
-    href: "/neighborhoods/lake-las-vegas",
+    href: "/neighborhoods/henderson",
     image: luxuryImages.neighborhoods.lakeLasVegas,
     note: "Lakefront and golf-adjacent Mediterranean architecture around a 320-acre private lake.",
   },

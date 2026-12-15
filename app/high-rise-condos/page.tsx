@@ -89,14 +89,14 @@ export default function HighRiseCondosPage() {
                   </a>
                   ,{" "}
                   <a
-                    href="/neighborhoods/macdonald-highlands"
+                    href="/neighborhoods/henderson"
                     className="text-blue-600 underline"
                   >
                     MacDonald Highlands
                   </a>
                   , and{" "}
                   <a
-                    href="/neighborhoods/ascaya"
+                    href="/neighborhoods/henderson"
                     className="text-blue-600 underline"
                   >
                     Ascaya

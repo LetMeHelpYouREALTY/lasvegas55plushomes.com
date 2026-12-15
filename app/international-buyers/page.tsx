@@ -73,12 +73,12 @@ export default function InternationalBuyersPage() {
                   label: "The Ridges, Summerlin",
                 },
                 {
-                  href: "/neighborhoods/macdonald-highlands",
+                  href: "/neighborhoods/henderson",
                   label: "MacDonald Highlands",
                 },
-                { href: "/neighborhoods/ascaya", label: "Ascaya" },
+                { href: "/neighborhoods/henderson", label: "Ascaya" },
                 {
-                  href: "/neighborhoods/lake-las-vegas",
+                  href: "/neighborhoods/henderson",
                   label: "Lake Las Vegas",
                 },
                 {
