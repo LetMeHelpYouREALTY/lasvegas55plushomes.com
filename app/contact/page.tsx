@@ -139,6 +139,18 @@ export default function ContactPage() {
                 </div>
               </div>
 
+              {/* Book a call (replaces the old office map and directions) */}
+              <div className="flex gap-3 mb-8">
+                <a
+                  href="https://calendly.com/drjanduffy/15min?utm_source=lasvegas55plushomes&utm_medium=website&utm_campaign=book-a-call"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex-1 inline-flex items-center justify-center bg-blue-600 hover:bg-blue-700 text-white px-4 py-3 rounded-lg font-medium transition-colors"
+                >
+                  Book a 15-minute call
+                </a>
+              </div>
+
               {/* Credentials */}
               <div className="p-4 bg-blue-50 rounded-lg">
                 <p className="text-sm text-slate-700">
