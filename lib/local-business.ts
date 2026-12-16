@@ -29,17 +29,16 @@ export const localBusiness = {
     e164: "+17025001955",
   },
   email: "homes@heyberkshire.com",
+  /**
+   * City only. Dr. Jan's rule (Dec 16, 2026): no two sites show the same office
+   * address; the site on that address's Google Business Profile keeps it.
+   * 9406 Del Webb Blvd belongs to suncityvegas.com.
+   */
   address: {
-    streetAddress: "9406 Del Webb Blvd",
     addressLocality: "Las Vegas",
     addressRegion: "NV",
-    postalCode: "89134",
     addressCountry: "US",
-    full: "9406 Del Webb Blvd, Las Vegas, NV 89134",
-  },
-  geo: {
-    latitude: 36.2048,
-    longitude: -115.2954,
+    full: "Las Vegas, NV",
   },
   hoursDisplay: "Open daily 8:00 AM–8:00 PM",
   openingHours: "Mo-Su 08:00-20:00",
@@ -83,7 +82,7 @@ export const localBusiness = {
     "Offers online appointments",
   ],
   serviceAreas: [
-    "Sun City Summerlin, Las Vegas, NV 89134",
+    "Sun City Summerlin, Las Vegas, NV",
     "Las Vegas, NV 89135",
     "Las Vegas, NV 89138",
     "Las Vegas, NV 89166",
@@ -105,12 +104,8 @@ export const localBusiness = {
     "https://www.pinterest.com/bhhsluxury/",
     "https://www.facebook.com/DrJanDuffyRealtorCentennialHills/",
   ],
-  mapsEmbedSrc:
-    "https://maps.google.com/maps?q=9406%20Del%20Webb%20Blvd%2C%20Las%20Vegas%2C%20NV%2089134&output=embed",
-  mapsDirections:
-    "https://www.google.com/maps/dir/?api=1&destination=9406+Del+Webb+Blvd,+Las+Vegas,+NV+89134",
   googleReviews:
-    "https://www.google.com/maps/search/?api=1&query=Sun+City+Summerlin+55%2B+Real+Estate+Homes+by+Dr.+Jan+Duffy+9406+Del+Webb+Blvd+Las+Vegas",
+    "https://www.google.com/maps/search/?api=1&query=Sun+City+Summerlin+55%2B+Real+Estate+Homes+by+Dr.+Jan+Duffy",
   calendlyUrl: "https://calendly.com/drjanduffy/showing",
   realscoutAgentId: "QWdlbnQtMjI1MDUw",
 } as const;
@@ -131,16 +126,9 @@ export function localBusinessJsonLd() {
     foundingDate: localBusiness.foundingDate,
     address: {
       "@type": "PostalAddress",
-      streetAddress: localBusiness.address.streetAddress,
       addressLocality: localBusiness.address.addressLocality,
       addressRegion: localBusiness.address.addressRegion,
-      postalCode: localBusiness.address.postalCode,
       addressCountry: localBusiness.address.addressCountry,
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: localBusiness.geo.latitude,
-      longitude: localBusiness.geo.longitude,
     },
     openingHoursSpecification: localBusiness.openingHoursSpecification,
     areaServed: localBusiness.serviceAreas.map((name) => ({

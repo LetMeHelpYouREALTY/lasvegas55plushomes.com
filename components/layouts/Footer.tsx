@@ -189,9 +189,9 @@ export default function Footer() {
               <li className="flex items-start">
                 <MapPin className="h-5 w-5 mr-3 text-gold flex-shrink-0 mt-0.5" />
                 <span className="text-slate-300 text-sm">
-                  9406 Del Webb Blvd
+                  Berkshire Hathaway HomeServices Nevada Properties
                   <br />
-                  Las Vegas, NV 89134
+                  Nevada License S.0197614.LLC
                 </span>
               </li>
               <li className="flex items-center">

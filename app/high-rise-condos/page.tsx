@@ -111,7 +111,7 @@ export default function HighRiseCondosPage() {
         <RealScoutListings />
         <LuxuryCta
           title="Tour High-Rise Residences"
-          subtitle="Call (702) 500-1955. Office: 9406 Del Webb Blvd, Las Vegas, NV 89134."
+          subtitle="Call (702) 500-1955."
         />
       </main>
       <AgentPresence />

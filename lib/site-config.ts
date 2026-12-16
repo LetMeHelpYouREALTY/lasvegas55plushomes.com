@@ -28,16 +28,15 @@ export const agentInfo = {
 
 export const officeInfo = {
   name: "Berkshire Hathaway HomeServices Nevada Properties",
+  /**
+   * City only. Dr. Jan's rule (Dec 16, 2026): no two sites show the same office
+   * address; the site on that address's Google Business Profile keeps it.
+   * 9406 Del Webb Blvd belongs to suncityvegas.com.
+   */
   address: {
-    street: "9406 Del Webb Blvd",
     city: "Las Vegas",
     state: "NV",
-    zip: "89134",
-    full: "9406 Del Webb Blvd, Las Vegas, NV 89134",
-  },
-  coordinates: {
-    lat: 36.1893,
-    lng: -115.2821,
+    full: "Las Vegas, NV",
   },
   phone: "(702) 500-1955",
   phoneTel: "tel:+17025001955",

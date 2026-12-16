@@ -5,10 +5,8 @@ export const businessInfo = {
   // NAP - Must match GBP exactly
   name: "Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy",
   address: {
-    streetAddress: "9406 Del Webb Blvd",
     addressLocality: "Las Vegas",
     addressRegion: "NV",
-    postalCode: "89134",
     addressCountry: "US",
   },
   phone: {
@@ -31,12 +29,6 @@ export const businessInfo = {
     friday: "08:00-20:00",
     saturday: "08:00-20:00",
     sunday: "08:00-20:00",
-  },
-
-  // Geo coordinates for distance ranking
-  geo: {
-    latitude: 36.1941,
-    longitude: -115.2678,
   },
 
   // Service areas - Start focused, expand with prominence
@@ -180,7 +172,7 @@ Dr. Jan's approach is simple: treat every client like family, know the market in
 
 55+ active adult community specialization covers Sun City Summerlin (Nevada's largest 55+ community), Sun City Anthem in Henderson, Del Webb Lake Las Vegas, and Solera at Anthem. Investment property expertise spans single-family rentals, multi-family opportunities, and short-term rental analysis across the Las Vegas metro area.
 
-Office located at 9406 Del Webb Blvd, Las Vegas, NV 89134. Open daily 8:00 AM–8:00 PM. Call (702) 500-1955 for a free consultation or visit https://www.lasvegas55plushomes.com to start your Las Vegas real estate journey today.`,
+Based in Las Vegas, NV. Open daily 8:00 AM–8:00 PM. Call (702) 500-1955 for a free consultation or visit https://www.lasvegas55plushomes.com to start your Las Vegas real estate journey today.`,
 };
 
 // FAQ Schema for GBP Q&A section
@@ -230,7 +222,7 @@ export const gbpFAQs = [
   {
     question: "How do I schedule a consultation with Dr. Jan Duffy?",
     answer:
-      "Call or text (702) 500-1955 for immediate assistance, or email homes@heyberkshire.com. Office visits available at 9406 Del Webb Blvd, Las Vegas, NV 89134. Open daily 8:00 AM–8:00 PM.",
+      "Call or text (702) 500-1955 for immediate assistance, or email homes@heyberkshire.com. Meetings by appointment in Las Vegas, NV. Open daily 8:00 AM–8:00 PM.",
   },
   {
     question: "Does Dr. Jan help with investment properties in Las Vegas?",
@@ -254,11 +246,6 @@ export function generateLocalBusinessSchema() {
     address: {
       "@type": "PostalAddress",
       ...businessInfo.address,
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: businessInfo.geo.latitude,
-      longitude: businessInfo.geo.longitude,
     },
     openingHoursSpecification: [
       {

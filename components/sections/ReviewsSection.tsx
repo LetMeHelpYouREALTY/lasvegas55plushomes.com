@@ -70,7 +70,7 @@ export default function ReviewsSection({
   title = "What Our Clients Say",
   subtitle = "Real testimonials from satisfied clients across Las Vegas and Henderson",
   googleReviewsUrl = process.env.NEXT_PUBLIC_GBP_REVIEWS_URL ||
-    "https://www.google.com/maps/search/?api=1&query=Sun+City+Summerlin+55%2B+Real+Estate+Homes+by+Dr.+Jan+Duffy+9406+Del+Webb+Blvd+Las+Vegas",
+    "https://www.google.com/maps/search/?api=1&query=Sun+City+Summerlin+55%2B+Real+Estate+Homes+by+Dr.+Jan+Duffy",
   className = "",
 }: ReviewsSectionProps) {
   return (

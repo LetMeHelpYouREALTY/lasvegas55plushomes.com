@@ -38,10 +38,7 @@ export default function AgentPresence({
               </Link>
             </div>
             <p className="mt-4 text-sm text-white/65">
-              {localBusiness.address.streetAddress},{" "}
-              {localBusiness.address.addressLocality},{" "}
-              {localBusiness.address.addressRegion}{" "}
-              {localBusiness.address.postalCode}
+              Berkshire Hathaway HomeServices Nevada Properties · Nevada License S.0197614.LLC
             </p>
           </div>
         </div>

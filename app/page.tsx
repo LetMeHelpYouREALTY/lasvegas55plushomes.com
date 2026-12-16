@@ -51,10 +51,8 @@ export default async function Home() {
     telephone: "+17025001955",
     address: {
       "@type": "PostalAddress",
-      streetAddress: "9406 Del Webb Blvd",
       addressLocality: "Las Vegas",
       addressRegion: "NV",
-      postalCode: "89134",
     },
   };
 

@@ -92,13 +92,9 @@ export default function GoogleBusinessPage() {
                     <div className="flex items-start gap-3">
                       <MapPin className="h-5 w-5 text-blue-400 mt-1 flex-shrink-0" />
                       <div>
-                        <p className="font-medium">
-                          {businessInfo.address.streetAddress}
-                        </p>
                         <p>
                           {businessInfo.address.addressLocality},{" "}
-                          {businessInfo.address.addressRegion}{" "}
-                          {businessInfo.address.postalCode}
+                          {businessInfo.address.addressRegion}
                         </p>
                       </div>
                     </div>
@@ -375,10 +371,8 @@ export default function GoogleBusinessPage() {
                 </Link>
               </div>
               <p className="text-slate-400 text-sm mt-6">
-                {businessInfo.address.streetAddress},{" "}
                 {businessInfo.address.addressLocality},{" "}
-                {businessInfo.address.addressRegion}{" "}
-                {businessInfo.address.postalCode}
+                {businessInfo.address.addressRegion}
               </p>
             </div>
           </section>

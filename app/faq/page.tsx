@@ -143,7 +143,7 @@ const faqCategories = [
       },
       {
         q: "How do I contact Dr. Jan Duffy?",
-        a: "Call or text (702) 500-1955 or email homes@heyberkshire.com. Office located at 9406 Del Webb Blvd, Las Vegas, NV 89134.",
+        a: "Call or text (702) 500-1955 or email homes@heyberkshire.com. Based in Las Vegas, NV.",
       },
       {
         q: "What areas does Dr. Jan cover?",

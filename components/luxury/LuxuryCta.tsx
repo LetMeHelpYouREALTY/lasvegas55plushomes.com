@@ -42,7 +42,7 @@ export default function LuxuryCta({ title, subtitle }: LuxuryCtaProps) {
               {AGENT_PHOTO.name} | {AGENT_PHOTO.title}
             </p>
             <p className="mt-2 text-sm text-white/55">
-              9406 Del Webb Blvd, Las Vegas, NV 89134
+              Berkshire Hathaway HomeServices Nevada Properties · Nevada License S.0197614.LLC
             </p>
           </div>
         </div>

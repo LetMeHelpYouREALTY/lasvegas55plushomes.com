@@ -131,10 +131,8 @@ export const luxuryCtaPhone = {
 
 export const luxuryOfficeNap = {
   name: localBusiness.name,
-  street: localBusiness.address.streetAddress,
   city: localBusiness.address.addressLocality,
   state: localBusiness.address.addressRegion,
-  zip: localBusiness.address.postalCode,
   hours: localBusiness.hoursDisplay,
 };
 

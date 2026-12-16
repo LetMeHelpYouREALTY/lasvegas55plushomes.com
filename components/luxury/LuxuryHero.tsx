@@ -52,8 +52,7 @@ export default function LuxuryHero({
             </a>
             <span className="inline-flex items-center">
               <MapPin className="h-4 w-4 mr-2 text-gold" />
-              {luxuryOfficeNap.street}, {luxuryOfficeNap.city},{" "}
-              {luxuryOfficeNap.state} {luxuryOfficeNap.zip}
+              {luxuryOfficeNap.city}, {luxuryOfficeNap.state}
             </span>
             <span className="inline-flex items-center">
               <Clock className="h-4 w-4 mr-2 text-gold" />

@@ -135,7 +135,7 @@ export default function OffMarketPage() {
         <RealScoutListings />
         <LuxuryCta
           title="Need a Quiet Path to Market?"
-          subtitle="Call (702) 500-1955. 9406 Del Webb Blvd, Las Vegas, NV 89134."
+          subtitle="Call (702) 500-1955."
         />
       </main>
       <AgentPresence />
