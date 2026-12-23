@@ -33,7 +33,7 @@ export default function Footer() {
               </div>
             </div>
             <h3 className="font-bold text-xl mb-4">
-              Sun City Summerlin 55+ Real Estate
+              Las Vegas 55+ Homes
             </h3>
             <p className="text-slate-300 mb-4 text-sm">
               Your trusted real estate partner in Las Vegas, Henderson, and
@@ -220,8 +220,8 @@ export default function Footer() {
         <div className="border-t border-slate-800 mt-8 pt-8">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-slate-400 text-sm text-center md:text-left">
-              © {currentYear} Sun City Summerlin 55+ Real Estate | Homes by Dr.
-              Jan Duffy. All Rights Reserved.
+              © {currentYear} Las Vegas 55+ Homes | Dr. Jan Duffy. All Rights
+              Reserved.
             </p>
             <div className="flex flex-wrap justify-center gap-4 text-sm">
               <Link

@@ -108,7 +108,7 @@ const faqSchema = {
 const localBusinessSchema = {
   "@context": "https://schema.org",
   "@type": "RealEstateAgent",
-  name: "Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy",
+  name: "Las Vegas 55+ Homes | Dr. Jan Duffy",
   description:
     "55+ community specialist helping active adults find their perfect Las Vegas retirement home",
   telephone: "(702) 500-1955",

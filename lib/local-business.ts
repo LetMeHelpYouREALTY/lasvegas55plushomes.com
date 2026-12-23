@@ -1,14 +1,14 @@
 /**
- * Google Business Profile NAP for https://www.lasvegas55plushomes.com
+ * Business details for https://www.lasvegas55plushomes.com
  * (www is the primary host; apex 301s to www).
  * Visible text and LocalBusiness schema must match this file.
- * Source: GBP “Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy”
- * (captured 2026-09-11).
+ * This site has no Google Business Profile of its own; the Sun City Summerlin
+ * profile belongs to suncityvegas.com, so this site uses its own name.
  */
 
 export const localBusiness = {
-  name: "Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy",
-  shortName: "Sun City Summerlin 55+ Real Estate",
+  name: "Las Vegas 55+ Homes | Dr. Jan Duffy",
+  shortName: "Las Vegas 55+ Homes",
   agentName: "Dr. Jan Duffy",
   license: "S.0197614.LLC",
   brokerage: "Berkshire Hathaway HomeServices Nevada Properties",
@@ -104,8 +104,6 @@ export const localBusiness = {
     "https://www.pinterest.com/bhhsluxury/",
     "https://www.facebook.com/DrJanDuffyRealtorCentennialHills/",
   ],
-  googleReviews:
-    "https://www.google.com/maps/search/?api=1&query=Sun+City+Summerlin+55%2B+Real+Estate+Homes+by+Dr.+Jan+Duffy",
   calendlyUrl: "https://calendly.com/drjanduffy/showing",
   realscoutAgentId: "QWdlbnQtMjI1MDUw",
 } as const;

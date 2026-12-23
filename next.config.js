@@ -22,6 +22,8 @@ const nextConfig = {
   // Redirect apex (non-www) to www — www is the primary/canonical host
   async redirects() {
     return [
+      // This site has no Google Business Profile of its own
+      { source: "/google-business", destination: "/contact", permanent: true },
       {
         source: "/:path*",
         has: [

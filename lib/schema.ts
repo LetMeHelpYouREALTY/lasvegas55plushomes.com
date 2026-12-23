@@ -85,7 +85,7 @@ export function generateRealEstateAgentSchema() {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
     "@id": `${BASE_URL}#organization`,
-    name: "Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy",
+    name: "Las Vegas 55+ Homes | Dr. Jan Duffy",
     alternateName: [
       "HeyBerkshire",
       "BHHS Nevada Properties",
@@ -293,7 +293,7 @@ export function generateReviewSchema(reviews: ReviewItem[]) {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
     "@id": `${BASE_URL}#organization`,
-    name: "Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy",
+    name: "Las Vegas 55+ Homes | Dr. Jan Duffy",
     review: reviews.map((review) => ({
       "@type": "Review",
       author: {

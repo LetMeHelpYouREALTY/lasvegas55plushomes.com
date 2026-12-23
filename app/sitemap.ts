@@ -44,11 +44,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "monthly" as const,
     },
     {
-      url: `${baseUrl}/google-business`,
-      priority: 0.9,
-      changeFrequency: "monthly" as const,
-    },
-    {
       url: `${baseUrl}/faq`,
       priority: 0.8,
       changeFrequency: "monthly" as const,

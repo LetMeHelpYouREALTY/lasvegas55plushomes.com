@@ -43,7 +43,7 @@ export default async function Home() {
   const organizationSchema = {
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
-    name: "Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy",
+    name: "Las Vegas 55+ Homes | Dr. Jan Duffy",
     url:
       config.domain !== "default"
         ? canonicalOrigin(config.domain)

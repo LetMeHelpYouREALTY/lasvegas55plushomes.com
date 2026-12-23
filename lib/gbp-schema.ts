@@ -3,7 +3,7 @@
 
 export const businessInfo = {
   // NAP - Must match GBP exactly
-  name: "Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy",
+  name: "Las Vegas 55+ Homes | Dr. Jan Duffy",
   address: {
     addressLocality: "Las Vegas",
     addressRegion: "NV",

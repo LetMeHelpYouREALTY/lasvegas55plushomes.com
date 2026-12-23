@@ -42,7 +42,7 @@ const servicesSchema = {
   "@type": "Service",
   provider: {
     "@type": "RealEstateAgent",
-    name: "Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy",
+    name: "Las Vegas 55+ Homes | Dr. Jan Duffy",
     telephone: "+17025001955",
   },
   areaServed: "Las Vegas, Henderson, Summerlin, Clark County NV",

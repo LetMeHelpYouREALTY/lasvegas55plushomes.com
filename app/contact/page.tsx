@@ -22,7 +22,7 @@ import { AGENT_PHOTO } from "@/lib/agent-photo";
 export const metadata: Metadata = {
   title: "Contact Dr. Jan Duffy | Las Vegas REALTOR®",
   description:
-    "Contact Dr. Jan Duffy. Schedule an appointment, get directions, or call (702) 500-1955. Las Vegas, Henderson, Summerlin real estate expert.",
+    "Contact Dr. Jan Duffy. Schedule an appointment or call (702) 500-1955. Las Vegas, Henderson, Summerlin real estate expert.",
   keywords: [
     "contact real estate agent Las Vegas",
     "Berkshire Hathaway contact",
@@ -37,7 +37,7 @@ const contactSchema = {
   "@type": "ContactPage",
   mainEntity: {
     "@type": "RealEstateAgent",
-    name: "Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy",
+    name: "Las Vegas 55+ Homes | Dr. Jan Duffy",
     image: "https://www.lasvegas55plushomes.com/images/dr-jan-duffy.jpg",
     telephone: "+17025001955",
     email: "homes@heyberkshire.com",

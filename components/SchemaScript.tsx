@@ -119,7 +119,7 @@ export function ReviewSchema({
     "@context": "https://schema.org",
     "@type": "RealEstateAgent",
     "@id": `${siteConfig.url}#organization`,
-    name: "Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy",
+    name: "Las Vegas 55+ Homes | Dr. Jan Duffy",
   };
 
   if (reviews && reviews.length > 0) {

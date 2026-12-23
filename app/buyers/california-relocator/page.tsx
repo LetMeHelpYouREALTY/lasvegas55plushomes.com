@@ -84,7 +84,7 @@ const faqSchema = {
 const realEstateAgentSchema = {
   "@context": "https://schema.org",
   "@type": "RealEstateAgent",
-  name: "Sun City Summerlin 55+ Real Estate | Homes by Dr. Jan Duffy",
+  name: "Las Vegas 55+ Homes | Dr. Jan Duffy",
   telephone: "+17025001955",
   url: "https://www.lasvegas55plushomes.com/buyers/california-relocator",
   address: {
