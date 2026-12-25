@@ -22,7 +22,7 @@ export default function CTASection() {
               className="bg-white text-forest hover:bg-forest-soft"
             >
               <a
-                href="http://drjanduffy.realscout.com/"
+                href="https://drjanduffy.realscout.com/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2"

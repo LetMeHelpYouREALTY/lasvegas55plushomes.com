@@ -23,7 +23,7 @@ export default function Navbar() {
   const mainNavLinks = [
     { href: "/", label: "Home", external: false },
     {
-      href: "http://drjanduffy.realscout.com/",
+      href: "https://drjanduffy.realscout.com/",
       label: "Properties",
       external: true,
     },
