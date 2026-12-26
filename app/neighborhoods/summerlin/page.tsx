@@ -51,7 +51,7 @@ const summerlinFaqs = [
   {
     question: "How long do homes stay on the market in Summerlin?",
     answer:
-      "Summerlin homes currently average 22 days on market, faster than the Las Vegas Valley average of 28 days. Well-priced homes in desirable villages often receive multiple offers within the first week.",
+      "Summerlin homes currently average 22 days on market. Well-priced homes in desirable villages often receive multiple offers within the first week.",
   },
   {
     question:
@@ -446,8 +446,7 @@ export default function SummerlinPage() {
                   How long do homes stay on the market in Summerlin?
                 </h3>
                 <p className="text-slate-600">
-                  Summerlin homes currently average 22 days on market, faster
-                  than the Las Vegas Valley average of 28 days. Well-priced
+                  Summerlin homes currently average 22 days on market. Well-priced
                   homes in desirable villages often receive multiple offers
                   within the first week.
                 </p>

@@ -160,16 +160,16 @@ export default async function Home() {
           <div className="container mx-auto px-4">
             <div className="text-center mb-10">
               <h2 className="text-3xl font-bold mb-3 text-white">
-                {config.neighborhood} Real Estate Market
+                ZIP 89134 (Sun City Summerlin area) Market, November 2026
               </h2>
-              <p className="text-white/70">Current data — updated regularly</p>
+              <p className="text-white/70">ZIP 89134 (Sun City Summerlin area), all residential · Source: Rechat market data, November 2026 · Small areas swing month to month</p>
             </div>
             <div className="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-4xl mx-auto">
               {[
-                { value: "$450K", label: "Median Price", sub: "+4.2% YoY" },
-                { value: "28", label: "Avg Days on Market", sub: "" },
-                { value: "4,850", label: "Active Listings", sub: "" },
-                { value: "2.1", label: "Months Inventory", sub: "" },
+                { value: "$444,944", label: "Median Sale Price", sub: "Down 12.8% from a year ago" },
+                { value: "38", label: "Homes Sold in November", sub: "Down 17.4% from a year ago" },
+                { value: "45", label: "Days on Market", sub: "34 days a year ago" },
+                { value: "93.7%", label: "Sale-to-List Price", sub: "" },
               ].map(({ value, label, sub }) => (
                 <div key={label} className="text-center">
                   <div className="text-4xl font-bold text-gold-bright mb-1">
