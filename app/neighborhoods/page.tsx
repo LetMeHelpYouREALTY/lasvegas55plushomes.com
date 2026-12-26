@@ -23,8 +23,8 @@ const neighborhoods = [
   {
     name: "Summerlin",
     slug: "summerlin",
-    medianPrice: "$625,000",
-    priceChange: "+6.8%",
+    medianPrice: "$730,000",
+    priceChange: "Median sale, ZIP 89138 · Rechat, Nov 2026",
     description:
       "Premier master-planned community with parks, trails, and nearby public schools",
     highlights: [
@@ -38,8 +38,8 @@ const neighborhoods = [
   {
     name: "Henderson",
     slug: "henderson",
-    medianPrice: "$485,000",
-    priceChange: "+5.1%",
+    medianPrice: "$472,375",
+    priceChange: "Median sale, Henderson · Rechat, Nov 2026",
     description:
       "Nevada's second-largest city known for parks, schools, and master-planned living",
     highlights: [
@@ -53,8 +53,8 @@ const neighborhoods = [
   {
     name: "Green Valley",
     slug: "green-valley",
-    medianPrice: "$520,000",
-    priceChange: "+4.8%",
+    medianPrice: "$407,500",
+    priceChange: "Median sale, ZIP 89074 · Rechat, Nov 2026",
     description:
       "Established Henderson community with mature landscaping and excellent amenities",
     highlights: [
@@ -68,8 +68,8 @@ const neighborhoods = [
   {
     name: "The Ridges",
     slug: "the-ridges",
-    medianPrice: "$2,500,000",
-    priceChange: "+8.5%",
+    medianPrice: "Ask for comps",
+    priceChange: "5 sold in Nov 2026, too few for a median · Rechat",
     description:
       "Ultra-luxury guard-gated community with custom estates and celebrity residents",
     highlights: [
@@ -83,8 +83,8 @@ const neighborhoods = [
   {
     name: "Southern Highlands",
     slug: "southern-highlands",
-    medianPrice: "$750,000",
-    priceChange: "+7.2%",
+    medianPrice: "$497,450",
+    priceChange: "Median sale, ZIP 89141 · Rechat, Nov 2026",
     description:
       "Master-planned luxury community with championship golf and mountain views",
     highlights: [
@@ -98,8 +98,8 @@ const neighborhoods = [
   {
     name: "North Las Vegas",
     slug: "north-las-vegas",
-    medianPrice: "$385,000",
-    priceChange: "+3.2%",
+    medianPrice: "$408,000",
+    priceChange: "Median sale, North Las Vegas · Rechat, Nov 2026",
     description:
       "Rapidly growing area with affordable new construction communities",
     highlights: [
@@ -113,8 +113,8 @@ const neighborhoods = [
   {
     name: "Skye Canyon",
     slug: "skye-canyon",
-    medianPrice: "$550,000",
-    priceChange: "+5.5%",
+    medianPrice: "$532,000",
+    priceChange: "Median sale, ZIP 89166 · Rechat, Nov 2026",
     description:
       "Newer master-planned community in northwest Las Vegas with mountain views",
     highlights: ["New Homes", "Mountain Views", "Skye Center", "Nearby public schools"],
@@ -123,8 +123,8 @@ const neighborhoods = [
   {
     name: "Centennial Hills",
     slug: "centennial-hills",
-    medianPrice: "$495,000",
-    priceChange: "+4.8%",
+    medianPrice: "$564,888",
+    priceChange: "Median sale, ZIP 89149 · Rechat, Nov 2026",
     description:
       "Northwest Las Vegas community with mountain proximity and family amenities",
     highlights: ["Mountain Access", "Parks", "Shopping"],
@@ -133,8 +133,8 @@ const neighborhoods = [
   {
     name: "Inspirada",
     slug: "inspirada",
-    medianPrice: "$525,000",
-    priceChange: "+5.0%",
+    medianPrice: "$478,250",
+    priceChange: "Median sale, ZIP 89044 · Rechat, Nov 2026",
     description:
       "Henderson master-planned community with resort-style living and modern homes",
     highlights: [
@@ -148,8 +148,8 @@ const neighborhoods = [
   {
     name: "Mountains Edge",
     slug: "mountains-edge",
-    medianPrice: "$475,000",
-    priceChange: "+4.5%",
+    medianPrice: "$469,750",
+    priceChange: "Median sale, ZIP 89178 · Rechat, Nov 2026",
     description:
       "Southwest Las Vegas master-planned community with mountain views and parks",
     highlights: [
@@ -205,7 +205,7 @@ export default function NeighborhoodsPage() {
                         {neighborhood.medianPrice}
                       </div>
                       <div className="text-sm text-green-600">
-                        {neighborhood.priceChange} YoY
+                        {neighborhood.priceChange}
                       </div>
                     </div>
                   </div>
@@ -297,7 +297,7 @@ export default function NeighborhoodsPage() {
 
         {/* Last Updated */}
         <div className="text-center text-sm text-slate-500 mt-8">
-          Last Updated: January 2026
+          Last Updated: December 26, 2026
         </div>
       </main>
       <RealScoutListings />
