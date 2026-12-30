@@ -50,7 +50,7 @@ const faqSchema = {
       name: "What makes Green Valley different from newer Henderson communities?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Green Valley, established in 1988, offers what newer communities can't: mature trees, established schools with proven track records, larger lots, and a genuine sense of community built over 35+ years.",
+        text: "Green Valley, established in 1988, offers mature trees and landscaping, larger lots, and homes built from 1988 onward.",
       },
     },
     {
@@ -133,8 +133,7 @@ export default function GreenValleyPage() {
           <section className="mb-16 max-w-5xl mx-auto">
             <div className="prose prose-lg max-w-none text-slate-700">
               <h2 className="text-3xl font-bold text-slate-900 mb-6">
-                Green Valley: Where Henderson Families Have Thrived for 35+
-                Years
+                Green Valley: Henderson's Original Master-Planned Community
               </h2>
               <p>
                 <strong>Green Valley</strong> holds a special place in
@@ -142,24 +141,17 @@ export default function GreenValleyPage() {
                 community. Established in 1988, Green Valley pioneered the
                 concept of thoughtfully designed neighborhoods in Southern
                 Nevada—long before master-planned communities became the norm.
-                Today, Dr. Jan Duffy continues to serve Green Valley families, helping new
-                generations discover what long-time residents already know: this
-                is one of the best places to live in Nevada.
+                Today, Dr. Jan Duffy continues to serve Green Valley buyers and sellers.
               </p>
               <p>
                 What makes Green Valley unique is something that can't be
                 replicated: time. Over three decades, the community has matured
                 into a verdant oasis with towering trees, established
-                landscaping, and a genuine neighborhood feel. While newer
-                communities offer shiny amenities, Green Valley offers something
-                more valuable—proven schools with track records of excellence,
-                neighbors who've built lifelong friendships, and the kind of
-                community cohesion that only develops over generations.
+                landscaping, and a genuine neighborhood feel. Nearby public schools are part of the Clark County School District; check zoning for any address with CCSD.
               </p>
               <p>
                 Dr. Jan Duffy knows which streets offer the best
-                mountain views, which school zones are most sought-after, and
-                which HOAs maintain their communities to the highest standards.
+                mountain views, and which HOAs maintain their communities to the highest standards.
                 This local knowledge gives Green Valley buyers and sellers a
                 distinct advantage.
               </p>
@@ -371,27 +363,8 @@ export default function GreenValleyPage() {
                 Valley South. Each area has distinct characteristics, price
                 points, and lifestyle offerings. Dr. Jan Duffy helps buyers
                 navigate these nuances and find the perfect fit—whether that's a
-                starter home for a young family or a forever home for empty
-                nesters looking to downsize without leaving the community they
-                love.
+                starter home or a single-story home for someone looking to downsize without leaving the community they love.
               </p>
-            </div>
-          </section>
-
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-blue-50 border-l-4 border-blue-600 rounded-lg p-8">
-              <blockquote className="text-lg text-slate-700 italic mb-4">
-                "Green Valley offers something newer communities can't
-                replicate—35 years of older neighborhoods, proven schools,
-                and a real sense of community. When clients tell me they want
-                tree-lined streets and neighbors who know each other's names, I
-                show them Green Valley. It's the original, and still one of the
-                best."
-              </blockquote>
-              <cite className="text-slate-900 font-semibold">
-                — Dr. Jan Duffy
-              </cite>
             </div>
           </section>
 
@@ -423,10 +396,7 @@ export default function GreenValleyPage() {
                   communities?
                 </h3>
                 <p className="text-slate-600">
-                  Green Valley, established in 1988, offers what newer
-                  communities can't: mature trees, established schools with
-                  proven track records, larger lots, and a genuine sense of
-                  community built over 35+ years.
+                  Green Valley, established in 1988, offers mature trees and landscaping, larger lots, and homes built from 1988 onward.
                 </p>
               </div>
               <div className="bg-white border border-slate-200 rounded-lg p-6">

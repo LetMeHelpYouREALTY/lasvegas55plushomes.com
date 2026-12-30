@@ -124,7 +124,7 @@ export default function MoveUpSellerPage() {
                   </h3>
                   <p className="text-slate-600 text-sm">
                     Upgrade from $450K starter to $650K+ in Downtown Summerlin
-                    area. Better schools, walkable amenities, Red Rock views.
+                    area. Walkable amenities, Red Rock views.
                   </p>
                 </div>
                 <ArrowRight className="h-6 w-6 text-blue-600 flex-shrink-0 ml-4" />
@@ -141,7 +141,7 @@ export default function MoveUpSellerPage() {
                     Green Valley → MacDonald Ranch
                   </h3>
                   <p className="text-slate-600 text-sm">
-                    Move from established Green Valley ($520K) to luxury
+                    Move from Green Valley ($520K) to luxury
                     Henderson ($800K+). Larger lots, custom features, mountain
                     views.
                   </p>
@@ -405,7 +405,7 @@ export default function MoveUpSellerPage() {
                 },
                 {
                   q: "How do schools factor into a move-up decision?",
-                  a: "Schools significantly impact both your quality of life and resale value. Moving to better school zones (like Summerlin's Palo Verde High School district or Henderson's Coronado) often justifies higher prices through appreciation and demand.",
+                  a: "If schools matter to you, name the schools you want (for example Palo Verde High School in Summerlin or Coronado High School in Henderson) and check zoning for each address with CCSD before you write an offer.",
                 },
                 {
                   q: "What are the tax implications of selling and buying?",

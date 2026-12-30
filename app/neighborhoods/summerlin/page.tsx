@@ -205,12 +205,7 @@ export default function SummerlinPage() {
                     </h4>
                   </div>
                   <p className="text-slate-600">
-                    Summerlin is home to some of Nevada's highest-performing
-                    schools. The community includes multiple Blue Ribbon
-                    schools, advanced STEM programs, and excellent private
-                    school options like The Meadows School and Bishop Gorman
-                    High School. Families consistently choose Summerlin for its
-                    exceptional educational opportunities.
+                    Summerlin is served by Clark County School District public schools, and private schools in the area include The Meadows School and Bishop Gorman High School. Check zoning for any address with CCSD.
                   </p>
                 </div>
               </div>
@@ -438,8 +433,7 @@ export default function SummerlinPage() {
                   communities?
                 </h3>
                 <p className="text-slate-600">
-                  Summerlin offers 150+ parks, 150+ miles of trails, top-rated
-                  schools, and stunning Red Rock Canyon views. The Howard Hughes
+                  Summerlin offers 150+ parks, 150+ miles of trails, and stunning Red Rock Canyon views. The Howard Hughes
                   Corporation has developed Summerlin with careful planning
                   since 1990, creating distinct villages each with unique
                   character.

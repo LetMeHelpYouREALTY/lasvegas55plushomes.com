@@ -82,7 +82,7 @@ const priceRanges = [
   },
   {
     range: "$400K - $600K",
-    description: "Family homes, older neighborhoods",
+    description: "3-4 bedroom homes, mature landscaping",
     count: "2,100+",
   },
   {
@@ -113,14 +113,14 @@ const neighborhoods = [
   {
     name: "Henderson",
     description:
-      "Nevada's second-largest city with master-planned communities and public crime data",
+      "Nevada's second-largest city with master-planned communities",
     medianPrice: "$472,375",
     daysOnMarket: 37,
   },
   {
     name: "Green Valley",
     description:
-      "Established Henderson community with mature landscaping and golf courses",
+      "Henderson community with mature landscaping and golf courses",
     medianPrice: "$407,500 (ZIP 89074)",
     daysOnMarket: 36,
   },
@@ -209,7 +209,7 @@ export default function ListingsPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Las Vegas offers diverse neighborhoods for every lifestyle and
               budget. Whether you're seeking luxury estates in guard-gated
-              communities, family homes near nearby public schools, or affordable
+              communities, 3-4 bedroom homes near parks, or affordable
               new construction, our comprehensive search tools help you find
               exactly what you're looking for. Browse the most popular searches
               below or use the advanced filters to customize your home search

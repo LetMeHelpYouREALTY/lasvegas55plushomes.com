@@ -96,7 +96,7 @@ const neighborhoods = [
   {
     name: "Green Valley",
     price: "$407.5K (ZIP 89074)",
-    description: "Established with mature landscaping",
+    description: "Mature landscaping, homes built from 1988",
   },
   {
     name: "The Ridges",
@@ -249,7 +249,7 @@ export default function BuyersPage() {
             <p className="text-slate-600 text-center max-w-3xl mx-auto mb-8">
               Las Vegas offers diverse neighborhoods for every lifestyle and
               budget. Whether you're seeking luxury estates in guard-gated
-              communities, family homes near nearby public schools, or affordable
+              communities, 3-4 bedroom homes near parks, or affordable
               new construction, Dr. Jan helps you find the perfect neighborhood.
               Here's a quick guide to November 2026 median sale prices (Rechat market data; ZIP-code figures cover wider areas) and what each area offers.
             </p>
@@ -486,8 +486,8 @@ export default function BuyersPage() {
                   a: "Buyers have more room right now. In November 2026 the Las Vegas valley had nearly a seven-month supply of homes, up from five months a year earlier (Las Vegas REALTORS®). About six months is usually called balanced, so buyers have more choices and more room to negotiate, though well-priced homes still sell: 69.2% sold within 60 days. Having a pre-approval and experienced agent gives you a significant advantage.",
                 },
                 {
-                  q: "What are the best neighborhoods for families in Las Vegas?",
-                  a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills are top choices for families, offering nearby public schools, parks, and community amenities. Dr. Jan can match you with the right neighborhood based on your priorities—schools, commute, budget, and lifestyle.",
+                  q: "Which Las Vegas neighborhoods have the most parks and larger floor plans?",
+                  a: "Summerlin, Henderson (Green Valley, Inspirada), and Centennial Hills offer larger floor plans, parks, trails, and community amenities. Name the schools you want and check zoning with CCSD. Dr. Jan can match you with the right neighborhood based on your priorities—floor plan, commute, budget, and lifestyle.",
                 },
               ].map((faq, index) => (
                 <div key={index} className="bg-slate-50 rounded-lg p-6">
