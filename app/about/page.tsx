@@ -261,9 +261,9 @@ export default function AboutPage() {
                   </div>
                   <div className="bg-blue-50 rounded-lg p-6 text-center">
                     <div className="text-3xl font-bold text-blue-600 mb-1">
-                      5.0★
+                      4.9★
                     </div>
-                    <div className="text-sm text-slate-600">Realtor.com (50 reviews)</div>
+                    <div className="text-sm text-slate-600">Realtor.com (51 reviews, December 2026)</div>
                   </div>
                 </div>
 
